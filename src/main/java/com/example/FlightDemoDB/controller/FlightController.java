@@ -9,7 +9,7 @@ public class FlightController {
     @GetMapping("/")
     public String home() {
 
-        return "index";
+        return "home";
 
     }
 

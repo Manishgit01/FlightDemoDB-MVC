@@ -1,16 +1,43 @@
-<%--
-  Created by IntelliJ IDEA.
-  User: manishgupta
-  Date: 20/07/26
-  Time: 3:48 pm
-  To change this template use File | Settings | File Templates.
---%>
 <%@ page contentType="text/html;charset=UTF-8" language="java" %>
+
+<!DOCTYPE html>
+
 <html>
+
 <head>
-    <title>Title</title>
+
+    <title>Flight Management System</title>
+
 </head>
+
 <body>
 
+<h1>Flight Management System</h1>
+
+<hr>
+
+<h2>Welcome to the Flight Management System</h2>
+
+<p>This application is built using:</p>
+
+<ul>
+    <li>Spring MVC</li>
+    <li>JSP</li>
+    <li>Apache Tomcat</li>
+    <li>Maven</li>
+</ul>
+
+<hr>
+
+<h3>Available Modules</h3>
+
+<ul>
+    <li>View Flights</li>
+    <li>Add Flight</li>
+    <li>Edit Flight</li>
+    <li>Delete Flight</li>
+</ul>
+
 </body>
+
 </html>
